@@ -1,0 +1,8 @@
+streamlit
+python-dotenv
+openai
+yt-dlp
+youtube-transcript-api
+opencv-python-headless
+streamlit-autorefresh
+requests
